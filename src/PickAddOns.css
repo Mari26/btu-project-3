@@ -1,0 +1,66 @@
+.addons-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.addon-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #d6d9e6;
+  padding: 16px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.addon-card:hover {
+  border-color: #483eff;
+}
+
+.addon-card.selected {
+  border-color: #483eff;
+  background-color: #f8f9ff;
+}
+
+.addon-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+/* Custom Checkbox Design */
+.checkbox {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #d6d9e6;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 12px;
+}
+
+.checkbox.checked {
+  background-color: #483eff;
+  border-color: #483eff;
+}
+
+.addon-card h3 {
+  color: #022959;
+  font-size: 16px;
+  margin: 0 0 5px 0;
+}
+
+.addon-card p {
+  color: #9699aa;
+  font-size: 14px;
+  margin: 0;
+}
+
+.addon-price {
+  color: #483eff;
+  font-size: 14px;
+}

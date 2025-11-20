@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap');
+
+/* 1. Global Reset & Font */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Ubuntu', sans-serif;
+}
+
+body {
+  background-color: #eef5ff; /* Light blue background for whole page */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 2. The Main White Card */
+.app-background {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+}
+
+.card-container {
+  display: flex;
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  width: 940px;
+  min-height: 600px;
+}
+
+/* 3. Left Sidebar Styles */
+.sidebar {
+  background-image: url('https://raw.githubusercontent.com/frontendmentor/multi-step-form/main/assets/images/bg-sidebar-desktop.svg');
+  background-size: cover;
+  background-color: #483eff; /* Fallback color */
+  width: 274px;
+  border-radius: 10px;
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  flex-shrink: 0; /* Prevent sidebar from shrinking */
+}
+
+/* Sidebar Steps */
+.step {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-transform: uppercase;
+}
+
+.step-number {
+  width: 33px;
+  height: 33px;
+  border: 1px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+/* Active Step Style */
+.step.active .step-number {
+  background-color: #bfe2fd;
+  color: #022959;
+  border-color: #bfe2fd;
+}
+
+.step-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.step-text span {
+  font-size: 12px;
+  color: #abbcff;
+}
+
+.step-text strong {
+  font-size: 14px;
+  color: white;
+  letter-spacing: 1px;
+}
+
+/* 4. Right Content Area */
+.step-content-wrapper {
+  flex: 1; /* Takes remaining width */
+  padding: 40px 100px; /* Spacing inside the form area */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Pushes buttons to bottom */
+}
+
+/* Form Header Typography */
+.form-content header {
+  margin-bottom: 35px;
+}
+
+.form-content h1 {
+  color: #022959;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.form-content p {
+  color: #9699aa;
+  font-size: 16px;
+}
+
+/* 5. Buttons (Shared Styles) */
+.button-wrapper {
+  margin-top: auto;
+  display: flex;
+  padding-top: 20px;
+}
+
+.button-wrapper.space-between {
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* Next Button */
+.btn-next {
+  background-color: #022959;
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-left: auto; /* Pushes to right if alone */
+  transition: background-color 0.2s;
+}
+
+.btn-next:hover {
+  background-color: #164a8a;
+}
+
+/* Confirm Button (Purple) */
+.btn-confirm {
+  background-color: #483eff;
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-confirm:hover {
+  opacity: 0.9;
+}
+
+/* Back Button */
+.btn-back {
+  background: transparent;
+  color: #9699aa;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-back:hover {
+  color: #022959;
+}

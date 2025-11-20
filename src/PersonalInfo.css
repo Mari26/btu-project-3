@@ -1,0 +1,45 @@
+/* Input Groups */
+.form-group {
+  margin-bottom: 24px;
+}
+
+.label-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+label {
+  color: #022959; /* Marine Blue */
+  font-weight: 500;
+}
+
+.error-msg {
+  color: #ed3548; /* Strawberry Red */
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #d6d9e6;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #022959;
+  /* font-weight: bold; */
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+/* Focus State (Purple) */
+input:focus {
+  border-color: #483eff;
+}
+
+/* Error State (Red) */
+input.input-error {
+  border-color: #ed3548;
+}
